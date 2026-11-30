@@ -43,6 +43,10 @@
   .portfolio-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px;}
   .portfolio-item {background: var(--berry-light); border-radius: 16px; padding: 16px; border: 1px solid rgba(139,28,66,0.05); box-shadow: 0 6px 24px rgba(139,28,66,.05); transition: transform 0.2s;}
   .portfolio-item:hover {transform: translateY(-4px);}
+
+  /* Кликабельная карточка-ссылка */
+  a.portfolio-item {display: block; color: inherit; text-decoration: none; cursor: pointer;}
+
   .portfolio-img-container {width: 100%; height: 260px; background: #e9ecef; border-radius: 10px; overflow: hidden; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #adb5bd; font-size: 14px; position: relative;}
   .portfolio-img-container img {width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);}
   
@@ -94,12 +98,21 @@
   </header>
   <div class="page-title"><h2>Наши работы</h2><p>Примеры реализованных проектов: от тиражных книг до эксклюзивной упаковки.</p></div>
   <div class="portfolio-grid">
-    <div class="portfolio-item"><div class="portfolio-img-container"><img src="book.jpg" alt="Книги в твердом переплете"></div><div class="portfolio-info"><h3>Книги в твердом переплете</h3><p>Печать на высококачественной бумаге, золотое тиснение фольгой.</p></div></div>
-    <div class="portfolio-item"><div class="portfolio-img-container"><img src="calendar.jpg" alt="Настенный перекидной календарь"></div><div class="portfolio-info"><h3>Настенный календарь</h3><p>Печать на мелованной бумаге, скрепление на пружину с люверсом.</p></div></div>
+    <a href="books.html" class="portfolio-item" aria-label="Подробнее о печати книг в твердом переплете">
+      <div class="portfolio-img-container"><img src="book.jpg" alt="Книги в твердом переплете"></div>
+      <div class="portfolio-info"><h3>Книги в твердом переплете</h3><p>Печать на высококачественной бумаге, золотое тиснение фольгой.</p></div>
+    </a>
+    <a href="calendars.html" class="portfolio-item" aria-label="Подробнее о печати настенных календарей">
+      <div class="portfolio-img-container"><img src="calendar.jpg" alt="Настенный перекидной календарь"></div>
+      <div class="portfolio-info"><h3>Настенный календарь</h3><p>Печать на мелованной бумаге, скрепление на пружину с люверсом.</p></div>
+    </a>
     <div class="portfolio-item"><div class="portfolio-img-container"><img src="bag.jpg" alt="Черные брендированные пакеты"></div><div class="portfolio-info"><h3>Брендированные пакеты</h3><p>Плотный картон, матовая ламинация, золотое тиснение и ручки-ленты.</p></div></div>
     <div class="portfolio-item"><div class="portfolio-img-container"><img src="pressa.jpg" alt="Печать глянцевого журнала"></div><div class="portfolio-info"><h3>Глянцевый журнал</h3><p>Красочная печать обложки и внутреннего блока, надежное скрепление.</p></div></div>
     <div class="portfolio-item"><div class="portfolio-img-container"><img src="vizitki.jpg" alt="Визитки премиум-класса"></div><div class="portfolio-info"><h3>Визитки премиум-класса</h3><p>Черный дизайнерский картон, тиснение фольгой, скругление углов.</p></div></div>
-    <div class="portfolio-item"><div class="portfolio-img-container"><img src="pack.jpg" alt="Премиальная подарочная коробка"></div><div class="portfolio-info"><h3>Подарочная коробка</h3><p>Премиальная упаковка с ложементом и атласной лентой.</p></div></div>
+    <a href="packaging.html" class="portfolio-item" aria-label="Подробнее о премиальной подарочной упаковке">
+      <div class="portfolio-img-container"><img src="pack.jpg" alt="Премиальная подарочная коробка"></div>
+      <div class="portfolio-info"><h3>Подарочная коробка</h3><p>Премиальная упаковка с ложементом и атласной лентой.</p></div>
+    </a>
   </div>
   <footer class="footer">
     <div class="footer-col"><strong>Позвонить <svg class="phone-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></strong><span style="font-size:13px; color:var(--berry); margin-bottom:4px;">Менеджер Алена Заостровных</span><a href="tel:+73432789642">+7 (343) 278-96-42</a><a href="tel:+79960320581">+7 (996) 032-05-81</a></div>
