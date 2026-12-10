@@ -13,7 +13,6 @@
   body{margin:0;padding:32px 16px;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
   .calc{max-width:980px;margin:0 auto}
   
-  /* Шапка */
   .brand{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:24px;flex-wrap:wrap}
   .brand-left a{display:flex;align-items:center;gap:18px;text-decoration:none}
   .brand img{height:66px;width:auto;display:block;flex-shrink:0}
@@ -28,7 +27,6 @@
   .page-title h2 {font-size: 32px; color: var(--berry); font-weight: 500; margin: 0 0 10px;}
   .page-title p {color: var(--muted); font-size: 16px; margin: 0; line-height: 1.5;}
 
-  /* Блоки */
   .card{background:var(--berry-light);border-radius:16px;padding:22px;margin-bottom:16px;border:1px solid rgba(139,28,66,0.05);box-shadow:0 6px 24px rgba(139,28,66,.05)}
   .card h3{font-size:20px;color:var(--berry);margin:0 0 15px;font-weight:500}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -55,7 +53,6 @@
   .total .val{font-size:40px;font-weight: 400;color:var(--price);letter-spacing:-1px}
   .perunit{text-align:right;font-size:14px;color:var(--muted);margin-top:4px; font-weight: 400;}
 
-  /* Кнопки действий */
   .actions { display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap; }
   .btn-action { flex: 1; padding: 14px; border-radius: 10px; font-size: 15px; font-weight: 500; text-align: center; cursor: pointer; transition: 0.15s; border: none; font-family: inherit; }
   .btn-print { background: var(--berry); color: #fff; box-shadow: 0 4px 12px rgba(139,28,66,.15); }
@@ -63,7 +60,6 @@
   .btn-copy { background: #fff; color: var(--berry); border: 2px solid var(--berry); }
   .btn-copy:hover { background: var(--berry-light); }
 
-  /* Заголовок для печати */
   .print-header { display: none; text-align: center; margin-bottom: 20px; }
   .print-header h2 { font-size: 24px; margin: 0 0 5px; }
   .print-header p { margin: 0; font-size: 14px; color: #555; }
@@ -75,7 +71,6 @@
   .footer-col strong{font-size:13px;color:var(--berry);font-weight:500;text-transform:uppercase}
   .footer a{color:var(--berry);text-decoration:none;font-weight:500;font-size:16px}
 
-  /* Мобильная адаптация */
   @media(max-width: 768px){
     body { padding: 16px 10px; }
     .brand { flex-direction: column; align-items: center; text-align: center; gap: 12px; }
@@ -92,7 +87,6 @@
     .actions { flex-direction: column; }
   }
 
-  /* Стили для печати (PDF) */
   @media print {
     body { background: #fff; padding: 0; color: #000; }
     .brand, .nav-menu, .header-contacts, .page-title, .card:not(.result), .hint-box, .footer, .actions { display: none !important; }
@@ -111,11 +105,10 @@
       <a href="index.html"><img src="logo_1.jpg" alt="Логотип" onerror="this.style.display='none'"><h1>Типография Екатеринбургской Епархии</h1></a>
     </div>
     <nav class="nav-menu">
-      <a href="index.html">Цифра</a>
+      <a href="index.html">О нас</a>
+      <a href="cifra.html">Цифра</a>
       <a href="offset.html" class="active">Офсет</a>
       <a href="services.html">Услуги</a>
-      <a href="portfolio.html">Портфолио</a>
-      <a href="about.html">О компании</a>
       <a href="post.html">Требования</a>
       <a href="contacts.html">Контакты</a>
     </nav>
@@ -148,7 +141,6 @@
       </div>
     </div>
 
-    <!-- БЛОК ДЛЯ ЛИСТОВОК -->
     <div id="leaflet-options" style="margin-top: 15px; padding: 15px; background: rgba(255,255,255,0.6); border-radius: 12px; border: 1px dashed var(--berry);">
       <h4 style="margin: 0 0 10px; color: var(--berry); font-size: 15px;">Параметры листовок</h4>
       <div class="grid">
@@ -182,7 +174,6 @@
       </div>
     </div>
 
-    <!-- БЛОК ДЛЯ БРОШЮР -->
     <div id="brochure-options" style="display: none; margin-top: 15px; padding: 15px; background: rgba(255,255,255,0.6); border-radius: 12px; border: 1px dashed var(--berry);">
       <h4 style="margin: 0 0 10px; color: var(--berry); font-size: 15px;">Параметры брошюры</h4>
       <div class="grid">
@@ -247,7 +238,6 @@
       </div>
     </div>
 
-    <!-- БЛОК ДЛЯ КНИГ -->
     <div id="book-options" style="display: none; margin-top: 15px; padding: 15px; background: rgba(255,255,255,0.6); border-radius: 12px; border: 1px dashed var(--berry);">
       <h4 style="margin: 0 0 10px; color: var(--berry); font-size: 15px;">Параметры книги</h4>
       
@@ -330,7 +320,6 @@
     </div>
   </div>
 
-  <!-- Заголовок для печатной версии -->
   <div class="print-header">
     <h2>Типография Екатеринбургской Епархии</h2>
     <p>Предварительная смета офсетной печати</p>
@@ -363,31 +352,17 @@
 </button>
 
 <script>
-/* ============================================================
-   НАСТРОЙКИ ОФСЕТА
-   ============================================================ */
 const PLATE_PRICE = 500;        
 const WASTE_PER_FORM = 50;      
-
-// Печать за 1 лист А2 (ЦЕНА ЗА РАБОТУ)
-const PRINT_PRICES = { 
-  '1+0': 2, 
-  '1+1': 4, 
-  '4+0': 8, 
-  '4+4': 16 
-};
-
-// Настройки бумаги: размер пачки и цена за пачку
+const PRINT_PRICES = { '1+0': 2, '1+1': 4, '4+0': 8, '4+4': 16 };
 const PAPER_INFO = { 
-  '80':  { packSize: 1000, packPrice: 3250 }, // ВХИ 80
-  '120': { packSize: 500,  packPrice: 3000 }, // Меловка 120
-  '250': { packSize: 300,  packPrice: 3300 }, // Меловка 250
-  '300': { packSize: 250,  packPrice: 3000 }  // Меловка 300
+  '80':  { packSize: 1000, packPrice: 3250 },
+  '120': { packSize: 500,  packPrice: 3000 },
+  '250': { packSize: 300,  packPrice: 3300 },
+  '300': { packSize: 250,  packPrice: 3000 }
 };
-
 const PRICE_CUT = 1.0;
 const PRICE_CREASE = 2.5;
-
 const ITEMS_PER_A2 = { 'A2': 1, 'A5': 8, 'A4': 4, 'A3': 2 };
 const PAGES_PER_A2 = { 'A5': 16, 'A4': 8 }; 
 const COVERS_PER_A2 = { 'A5': 8, 'A4': 4 };
@@ -397,57 +372,45 @@ const fmt = n => new Intl.NumberFormat('ru-RU').format(Math.round(n));
 
 function updateUI() {
   const product = document.getElementById('product').value;
-  
   document.getElementById('leaflet-options').style.display = (product === 'leaflet') ? 'block' : 'none';
   document.getElementById('brochure-options').style.display = (product === 'brochure') ? 'block' : 'none';
   document.getElementById('book-options').style.display = (product === 'book') ? 'block' : 'none';
   
-  // Автоматическое управление галочкой "Само на себя"
   const selfTurnCheckbox = document.getElementById('selfTurn');
   if (product === 'book' || product === 'brochure') {
     selfTurnCheckbox.checked = true; 
   } else {
     selfTurnCheckbox.checked = false; 
   }
-  
   calc();
 }
 
 function calc() {
   const product = document.getElementById('product').value;
   const qty = Math.max(1, Math.round(+document.getElementById('qty').value || 1));
-  
   const isSelfTurn = document.getElementById('selfTurn').checked;
   const isCut = document.getElementById('cut').checked;
   const isCrease = document.getElementById('crease').checked;
 
   let html = '';
   let total = 0;
-  let plainText = "Смета офсетной печати (Типография Екатеринбургской Епархии)\n";
-  plainText += "--------------------------------------------------\n";
+  let plainText = "Смета офсетной печати (Типография Екатеринбургской Епархии)\n--------------------------------------------------\n";
 
   const row = (l, v, detail = '') => {
     plainText += `${l}: ${v} ${detail ? '(' + detail + ')' : ''}\n`;
-    return `<div class="row">
-              <span>${l}</span>
-              <span>${v} <span class="unit-price">${detail}</span></span>
-            </div>`;
+    return `<div class="row"><span>${l}</span><span>${v} <span class="unit-price">${detail}</span></span></div>`;
   };
 
   function getPlatesPerSheet(color, selfTurn) {
-    let front = 0;
-    let back = 0;
+    let front = 0; let back = 0;
     if (color === '1+0' || color === '1+1') front = 1;
     if (color === '4+0' || color === '4+4') front = 4;
-    
     if (color === '1+1' || color === '4+4') back = front;
-    
     return front + (selfTurn ? 0 : back);
   }
 
   if (product === 'book' || product === 'brochure') {
     const isBook = product === 'book';
-    
     const format = document.getElementById(isBook ? 'book-format' : 'brochure-format').value;
     const pages = Math.max(4, Math.round(+document.getElementById(isBook ? 'book-pages' : 'brochure-pages').value || 4));
     const pBlock = document.getElementById(isBook ? 'book-paper' : 'brochure-paper').value;
@@ -457,18 +420,14 @@ function calc() {
     const binding = document.getElementById(isBook ? 'book-binding' : 'brochure-binding').value;
     const lamCover = isBook ? parseInt(document.getElementById('book-cover-lam').value) : 0;
 
-    // Блок
     const pagesPerSheet = PAGES_PER_A2[format];
     let sheetsPerCopy = Math.ceil(pages / pagesPerSheet);
     let cleanBlockSheets = sheetsPerCopy * qty;
-    
     let platesPerSheet = getPlatesPerSheet(cBlock, isSelfTurn);
     let platesBlock = sheetsPerCopy * platesPerSheet;
 
     const wasteBlockSheets = platesBlock * WASTE_PER_FORM;
     const totalBlockSheets = cleanBlockSheets + wasteBlockSheets;
-
-    // Расчет бумаги блока пачками
     const paperBlockData = PAPER_INFO[pBlock];
     const packsBlock = Math.ceil(totalBlockSheets / paperBlockData.packSize);
 
@@ -476,15 +435,11 @@ function calc() {
     const paperCostBlock = packsBlock * paperBlockData.packPrice;
     const platesCostBlock = platesBlock * PLATE_PRICE;
 
-    // Обложка
     const coversPerSheet = COVERS_PER_A2[format];
     let cleanCoverSheets = Math.ceil(qty / coversPerSheet);
-    
     let platesCover = getPlatesPerSheet(cCover, isSelfTurn); 
     const wasteCoverSheets = platesCover * WASTE_PER_FORM;
     const totalCoverSheets = cleanCoverSheets + wasteCoverSheets;
-
-    // Расчет бумаги обложки пачками
     const paperCoverData = PAPER_INFO[pCover];
     const packsCover = Math.ceil(totalCoverSheets / paperCoverData.packSize);
 
@@ -493,11 +448,8 @@ function calc() {
     const lamCostCover = lamCover > 0 ? totalCoverSheets * lamCover : 0;
     const platesCostCover = platesCover * PLATE_PRICE;
 
-    // Постпечать
     let bindPrice = BINDING_PRICES[binding];
     const bindCost = qty * bindPrice;
-    
-    // РЕЗКА: Считаем только чистые листы (без приладки)
     const cutCost = isCut ? (cleanBlockSheets + cleanCoverSheets) * PRICE_CUT : 0;
     const creaseCost = isCrease ? totalBlockSheets * PRICE_CREASE : 0;
 
@@ -505,16 +457,13 @@ function calc() {
             printCostCover + paperCostCover + lamCostCover + platesCostCover +
             bindCost + cutCost + creaseCost;
 
-    plainText += `Тираж: ${fmt(qty)} шт\n`;
-    plainText += `Формат: ${format}, ${pages} стр. (${sheetsPerCopy} листов А2 на 1 экз.)\n`;
-
+    plainText += `Тираж: ${fmt(qty)} шт\nФормат: ${format}, ${pages} стр. (${sheetsPerCopy} листов А2 на 1 экз.)\n`;
     html = row('Тираж', fmt(qty) + ' шт') +
            row('Листов А2 на блок (чистых)', fmt(cleanBlockSheets) + ' шт', `${sheetsPerCopy} л. × ${qty} экз.`) +
            row('Бумага на приладку (блок)', fmt(wasteBlockSheets) + ' шт') +
            row('Печать блока', fmt(printCostBlock) + ' ₽', `${cleanBlockSheets} отт. × ${PRINT_PRICES[cBlock]} ₽`) +
            row('Бумага блока', fmt(paperCostBlock) + ' ₽', `${packsBlock} пач. × ${paperBlockData.packPrice} ₽`) +
            row('Формы блока', fmt(platesCostBlock) + ' ₽', `${platesBlock} шт × ${PLATE_PRICE} ₽`) +
-           
            row('Листов А2 на обложку (чистых)', fmt(cleanCoverSheets) + ' шт') +
            row('Бумага на приладку (обложка)', fmt(wasteCoverSheets) + ' шт') +
            row('Печать обложки', fmt(printCostCover) + ' ₽', `${cleanCoverSheets} отт. × ${PRINT_PRICES[cCover]} ₽`) +
@@ -532,29 +481,22 @@ function calc() {
 
     const itemsPerA2 = ITEMS_PER_A2[format];
     let cleanSheets = Math.ceil(qty / itemsPerA2);
-    
     let plates = getPlatesPerSheet(color, isSelfTurn);
-
     const wasteSheets = plates * WASTE_PER_FORM;
     const totalSheets = cleanSheets + wasteSheets;
 
-    // Расчет бумаги пачками
     const paperData = PAPER_INFO[paper];
     const packs = Math.ceil(totalSheets / paperData.packSize);
 
     const printCost = cleanSheets * PRINT_PRICES[color];
     const paperCost = packs * paperData.packPrice;
     const platesCost = plates * PLATE_PRICE;
-    
-    // РЕЗКА: Считаем только чистые листы (без приладки)
     const cutCost = isCut ? cleanSheets * PRICE_CUT : 0;
     const creaseCost = isCrease ? totalSheets * PRICE_CREASE : 0;
 
     total = printCost + paperCost + platesCost + cutCost + creaseCost;
 
-    plainText += `Тираж: ${fmt(qty)} шт\n`;
-    plainText += `Формат: ${format}, Красочность: ${color}\n`;
-
+    plainText += `Тираж: ${fmt(qty)} шт\nФормат: ${format}, Красочность: ${color}\n`;
     html = row('Тираж', fmt(qty) + ' шт') +
            row('Листов А2 чистых', fmt(cleanSheets) + ' шт') +
            row('Бумага на приладку', fmt(wasteSheets) + ' шт') +
@@ -598,13 +540,8 @@ function copySummary() {
   });
 }
 
-// Слушатели
 document.getElementById('product').addEventListener('change', updateUI);
-['qty', 
- 'leaflet-format', 'leaflet-paper', 'leaflet-color',
- 'brochure-format', 'brochure-pages', 'brochure-paper', 'brochure-color', 'brochure-cover-paper', 'brochure-cover-color', 'brochure-binding',
- 'book-format', 'book-pages', 'book-paper', 'book-color', 'book-cover-paper', 'book-cover-color', 'book-cover-lam', 'book-binding'
-].forEach(id => {
+['qty', 'leaflet-format', 'leaflet-paper', 'leaflet-color', 'brochure-format', 'brochure-pages', 'brochure-paper', 'brochure-color', 'brochure-cover-paper', 'brochure-cover-color', 'brochure-binding', 'book-format', 'book-pages', 'book-paper', 'book-color', 'book-cover-paper', 'book-cover-color', 'book-cover-lam', 'book-binding'].forEach(id => {
   document.getElementById(id).addEventListener('change', calc);
   document.getElementById(id).addEventListener('input', calc);
 });
@@ -612,13 +549,16 @@ document.getElementById('product').addEventListener('change', updateUI);
   document.getElementById(id).addEventListener('change', calc);
 });
 
-// Подсветка чекбоксов
 document.querySelectorAll('.chk input').forEach(i => {
   const sync = () => i.closest('.chk').classList.toggle('on', i.checked);
   i.addEventListener('change', sync); sync();
 });
 
-// Запуск
+window.onscroll = function() {
+  const btn = document.getElementById("scrollTopBtn");
+  if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) { btn.classList.add("show"); } else { btn.classList.remove("show"); }
+};
+
 updateUI();
 </script>
 </body>
