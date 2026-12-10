@@ -46,7 +46,7 @@
   @media(max-width:680px){.contact-grid {grid-template-columns: 1fr;}}
   
   /* Стили для мессенджеров */
-  .messenger-links { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 10px; }
+  .messenger-links { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
   .messenger-links a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--berry); font-weight: 500; font-size: 16px; transition: transform 0.2s; }
   .messenger-links a:hover { transform: translateY(-2px); color: var(--angel-blue); }
   
@@ -110,7 +110,7 @@
         <p><a href="mailto:a.a.zaostrovnykh@yandex.ru" style="color: var(--berry); text-decoration: none;">a.a.zaostrovnykh@yandex.ru</a></p>
       </div>
       
-      <!-- НОВЫЙ БЛОК С МЕССЕНДЖЕРАМИ -->
+      <!-- БЛОК С МЕССЕНДЖЕРАМИ -->
       <div class="contact-item" style="grid-column: 1 / -1;">
         <h4>Мессенджеры</h4>
         <div class="messenger-links">
@@ -122,11 +122,7 @@
           </a>
           
           <a href="https://max.ru/u/f9LHodD0cOJ_8kNWspbYICjQDFGAOOM_eBqBOvCjDhU5TW_CZl48Rxv2xrQ" target="_blank" rel="noopener" title="Написать в MAX">
-            <svg width="28" height="28" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-              <rect x="2" y="2" width="20" height="20" rx="6" fill="#0077FF"/>
-              <text x="12" y="16" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">MAX</text>
-            </svg>
-            MAX
+            Написать в MAX
           </a>
         </div>
       </div>
