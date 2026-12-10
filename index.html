@@ -36,7 +36,57 @@
   .page-title {margin-bottom: 30px;}
   .page-title h2 {font-size: 32px; color: var(--berry); font-weight: 500; margin: 0 0 10px;}
   .page-title p {color: var(--muted); font-size: 16px; margin: 0; line-height: 1.5;}
-  
+
+  /* ЯРКИЙ БАННЕР ДЛЯ СКАЗОК */
+  .tales-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(120deg, #FFF5E1 0%, #FFE4E1 50%, #E6E6FA 100%);
+    border-radius: 16px;
+    padding: 30px;
+    margin: 30px 0 40px;
+    text-decoration: none;
+    color: var(--ink);
+    box-shadow: 0 8px 32px rgba(139,28,66,0.08);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .tales-banner::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    border-radius: 16px;
+    padding: 3px;
+    background: linear-gradient(120deg, #FFB6C1, #FFD700, #87CEFA);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+  .tales-banner:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(110,166,216,0.25);
+  }
+  .tales-content { flex: 1; padding-right: 20px;}
+  .tales-content h3 { color: var(--berry); margin: 0 0 10px; font-size: 26px; display: flex; align-items: center; gap: 10px;}
+  .tales-content p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.5;}
+  .tales-btn { 
+    background: var(--berry); 
+    color: #fff; 
+    padding: 14px 28px; 
+    border-radius: 12px; 
+    font-weight: 600; 
+    white-space: nowrap; 
+    transition: all 0.3s; 
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .tales-banner:hover .tales-btn { background: var(--angel-blue); box-shadow: 0 4px 15px rgba(110,166,216,0.4); }
+  /* КОНЕЦ БЛОКА СКАЗОК */
+
   .portfolio-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; margin-bottom: 40px;}
   .portfolio-item {background: var(--berry-light); border-radius: 16px; padding: 16px; border: 1px solid rgba(139,28,66,0.05); box-shadow: 0 6px 24px rgba(139,28,66,.05); transition: transform 0.2s;}
   .portfolio-item:hover {transform: translateY(-4px);}
@@ -73,6 +123,11 @@
     .nav-menu{margin-left:0;margin-top:15px;flex-wrap:wrap;}
     .header-contacts{text-align:left;margin-top:10px;}
   }
+  @media(max-width: 768px) {
+    .tales-banner { flex-direction: column; text-align: center; gap: 20px; padding: 20px; }
+    .tales-content { padding-right: 0; }
+    .tales-content h3 { justify-content: center; font-size: 22px; }
+  }
   @media(max-width:560px){.footer{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
@@ -98,6 +153,16 @@
   </header>
   
   <div class="page-title"><h2>Наши работы</h2><p>Примеры реализованных проектов: от тиражных книг до эксклюзивной упаковки.</p></div>
+
+  <!-- БЛОК С ДЕТСКИМИ СКАЗКАМИ -->
+  <a href="https://tales.print-games.ru" target="_blank" rel="noopener" class="tales-banner">
+    <div class="tales-content">
+      <h3>📚 Мир детских сказок</h3>
+      <p>Откройте для себя волшебные книги, созданные с любовью в нашей типографии. Яркие иллюстрации, увлекательные истории и безупречное качество печати для самых маленьких читателей!</p>
+    </div>
+    <span class="tales-btn">Перейти на сайт ✨</span>
+  </a>
+  <!-- КОНЕЦ БЛОКА СКАЗКАМИ -->
   
   <div class="portfolio-grid">
     <a href="books.html" class="portfolio-item" aria-label="Подробнее о печати книг в твердом переплете">
